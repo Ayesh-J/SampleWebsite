@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Ayesh — Sample Page</title>
+		<style>
+			:root{ --bg1:#0f172a; --bg2:#0ea5a4; --accent:#f8fafc }
+			html,body{height:100%;margin:0}
+			body{
+				display:flex;align-items:center;justify-content:center;
+				background:linear-gradient(135deg,var(--bg1),#071033 50%);
+				color:var(--accent);font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+			}
+			.card{width:min(720px,94vw);padding:48px;border-radius:16px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));box-shadow:0 6px 24px rgba(2,6,23,0.6);text-align:center}
+			h1{font-size:4.25rem;margin:0 0 8px;letter-spacing:-0.02em}
+			p{margin:0;color:rgba(248,250,252,0.8)}
+			.small{margin-top:18px;font-size:0.9rem;color:rgba(248,250,252,0.7)}
+			@media (max-width:520px){h1{font-size:2.4rem;padding:0 8px}}
+		</style>
+	</head>
+	<body>
+		<main class="card">
+			<h1>Ayesh</h1>
+			<p class="small">Welcome — this is a minimal sample webpage showing your name.</p>
+		</main>
+	</body>
+</html>
